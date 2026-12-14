@@ -1,0 +1,28 @@
+services:
+  apprise-api:
+    image: dgcosenza/apprise-api:latest
+    container_name: apprise-api
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:uid=1000,gid=1000,mode=1777,size=64m
+      - /dev/shm:uid=1000,gid=1000,mode=1777,size=64m
+    volumes:
+      - apprise_config:/config
+      - apprise_attach:/attach
+      - apprise_plugin:/plugin
+    environment:
+      TZ: UTC
+      APPRISE_STATEFUL_MODE: simple
+      APPRISE_WORKER_COUNT: "2"
+    ports:
+      - "127.0.0.1:8000:8000"
+
+volumes:
+  apprise_config:
+  apprise_attach:
+  apprise_plugin:
