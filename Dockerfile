@@ -86,6 +86,7 @@ COPY --chmod=0755 docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
 RUN set -eux; \
     ln -sf /opt/apprise/.venv/bin/supervisord /usr/local/bin/supervisord; \
     ln -sf /opt/apprise/.venv/bin/gunicorn /usr/local/bin/gunicorn; \
+    ln -sfn /usr/lib/nginx/modules /opt/apprise/modules; \
     /opt/apprise/.venv/bin/python -c "import apprise, django; print('apprise', apprise.__version__, 'django', django.__version__)"
 
 # ---- Stage 3: flattened runtime image (zero Dive waste) --------------------
