@@ -81,6 +81,7 @@ COPY --from=builder /opt/apprise/.venv/ /opt/apprise/.venv/
 COPY --from=builder /opt/apprise/webapp/ /opt/apprise/webapp/
 COPY --from=builder /opt/apprise/static/ /usr/share/nginx/html/s/
 COPY --from=builder /opt/notices/ /usr/share/doc/apprise-api-notices/
+COPY --chmod=0755 docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
 
 RUN set -eux; \
     ln -sf /opt/apprise/.venv/bin/supervisord /usr/local/bin/supervisord; \
@@ -116,7 +117,7 @@ USER apprise
 HEALTHCHECK --interval=30s --timeout=5s --start-period=25s --retries=3 \
     CMD ["curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1:8000/status"]
 
-ENTRYPOINT ["/usr/bin/tini", "--", "/opt/apprise/webapp/supervisord-startup"]
+ENTRYPOINT ["/usr/bin/tini", "--", "/usr/local/bin/docker-entrypoint.sh"]
 
 LABEL org.opencontainers.image.title="Apprise API (Debian 13)" \
       org.opencontainers.image.description="Hardened, rootless multi-arch Apprise API notification gateway built from official source on Debian 13 (trixie-slim), maintained by Daniel G. Cosenza from FNX Labs." \

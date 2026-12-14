@@ -31,7 +31,7 @@ for _ in $(seq 1 40); do
   [ "$status" = "unhealthy" ] && { docker logs "$NAME"; exit 1; }
   sleep 2
 done
-test "$(docker inspect -f '{{.State.Health.Status}}' "$NAME")" = "healthy"
+if [ "$(docker inspect -f '{{.State.Health.Status}}' "$NAME")" != "healthy" ]; then docker logs "$NAME"; exit 1; fi
 test "$(docker exec "$NAME" id -u)" = "1000"
 
 echo "== 2. Verify /status and root UI"
