@@ -54,7 +54,17 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Component | Resolved Version |
 | --- | --- |
 | Apprise API | `2.4.0` |
-| Base OS | `Debian 13 (trixie-slim)` |
+| Base OS | `Debian 13.8 (trixie-slim)` |
+| Architectures | `linux/amd64, linux/arm64` |
+| Compressed size (per arch) | `amd64: 89.6 MB, arm64: 89.6 MB` |
+| Last verified build (UTC) | `2026-12-14` |
+| Published multi-arch digest | `dgcosenza/apprise-api@sha256:b7e737422d0a37dfe6b17090f1ad58a36dee68f3dda1acb0a876d90f8eed5719` |
+| GHCR mirror | `ghcr.io/dgcosenza/apprise-api@sha256:b7e737422d0a37dfe6b17090f1ad58a36dee68f3dda1acb0a876d90f8eed5719` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/apprise-api@sha256:b7e737422d0a37dfe6b17090f1ad58a36dee68f3dda1acb0a876d90f8eed5719` |
+| Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (23 upstream-unfixed) |
+
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064`, `CVE-2026-137992` (+13 more in CI artifacts).
 <!-- versions:end -->
 
 ---
