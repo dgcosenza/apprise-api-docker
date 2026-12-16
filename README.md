@@ -59,9 +59,9 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 89.8 MB, arm64: 89.7 MB` |
 | Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/apprise-api@sha256:30f49920d461c97915f38bfd2e204d1e01c626b095c70838dd52bab5e34e94c0` |
-| GHCR mirror | `ghcr.io/dgcosenza/apprise-api@sha256:30f49920d461c97915f38bfd2e204d1e01c626b095c70838dd52bab5e34e94c0` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/apprise-api@sha256:30f49920d461c97915f38bfd2e204d1e01c626b095c70838dd52bab5e34e94c0` |
+| Published multi-arch digest | `dgcosenza/apprise-api@sha256:850d16e962601c2cbb2c4a9f809be7b7934f02290830b8cefd00b3c08d8e3b91` |
+| GHCR mirror | `ghcr.io/dgcosenza/apprise-api@sha256:850d16e962601c2cbb2c4a9f809be7b7934f02290830b8cefd00b3c08d8e3b91` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/apprise-api@sha256:850d16e962601c2cbb2c4a9f809be7b7934f02290830b8cefd00b3c08d8e3b91` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (24 upstream-unfixed) |
 
