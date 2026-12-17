@@ -58,14 +58,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 89.8 MB, arm64: 89.7 MB` |
-| Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/apprise-api@sha256:850d16e962601c2cbb2c4a9f809be7b7934f02290830b8cefd00b3c08d8e3b91` |
-| GHCR mirror | `ghcr.io/dgcosenza/apprise-api@sha256:850d16e962601c2cbb2c4a9f809be7b7934f02290830b8cefd00b3c08d8e3b91` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/apprise-api@sha256:850d16e962601c2cbb2c4a9f809be7b7934f02290830b8cefd00b3c08d8e3b91` |
+| Last verified build (UTC) | `2026-12-17` |
+| Published multi-arch digest | `dgcosenza/apprise-api@sha256:53a5ad468eff50cab4b20d429432480ec44991c70ab011636c5936120bb1a19f` |
+| GHCR mirror | `ghcr.io/dgcosenza/apprise-api@sha256:53a5ad468eff50cab4b20d429432480ec44991c70ab011636c5936120bb1a19f` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/apprise-api@sha256:53a5ad468eff50cab4b20d429432480ec44991c70ab011636c5936120bb1a19f` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (24 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (26 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064`, `CVE-2026-137992` (+14 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064` (+16 more in CI artifacts).
 <!-- versions:end -->
 
 ---
