@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/apprise-api` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [2.4.0] - 2026-12-25
+
+### Automated Daily Build
+- Verified components: Apprise API `2.4.0`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (31 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/apprise-api@sha256:9cf8906191c650225761b9bb2cd8199486c72ce496eb89cb3bbe403fe218890a` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [2.4.0] - 2026-12-24
 
 ### Automated Daily Build
