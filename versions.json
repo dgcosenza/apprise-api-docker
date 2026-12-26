@@ -11,7 +11,7 @@
   ],
   "sizes_mb": {
     "amd64": "89.8",
-    "arm64": "89.7"
+    "arm64": "89.8"
   },
   "signed": true,
   "slsa_provenance": true,
@@ -22,10 +22,10 @@
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
-  "build_date": "2026-12-25",
-  "built_at_utc": "2026-12-25T06:59:06Z",
-  "image_digest": "dgcosenza/apprise-api@sha256:9cf8906191c650225761b9bb2cd8199486c72ce496eb89cb3bbe403fe218890a",
-  "ghcr_digest": "ghcr.io/dgcosenza/apprise-api@sha256:9cf8906191c650225761b9bb2cd8199486c72ce496eb89cb3bbe403fe218890a",
+  "build_date": "2026-12-26",
+  "built_at_utc": "2026-12-26T06:41:08Z",
+  "image_digest": "dgcosenza/apprise-api@sha256:b8a4b7be5e33f431515fe8454785a6fdb74d1e744c7837e3360f7de930e584d5",
+  "ghcr_digest": "ghcr.io/dgcosenza/apprise-api@sha256:b8a4b7be5e33f431515fe8454785a6fdb74d1e744c7837e3360f7de930e584d5",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",
