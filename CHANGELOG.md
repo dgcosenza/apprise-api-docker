@@ -4,6 +4,20 @@ All notable changes to `dgcosenza/apprise-api` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [2.5.0] - 2026-12-31
+
+### Automated Daily Build
+- Verified components: Apprise API `2.5.0`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - With v2.5.0, **Apprise API is officially becoming Apprise Server!** :tada:
+  - The new branding better reflects what the project has evolved into. While the REST API remains a core component, Apprise Server has grown to offer a web interface, notification...
+  - This release introduces **Nudges**, extending the existing reminder functionality by allowing notifications to be scheduled before and/or after a reminder occurs. Want to receiv...
+  - The URL Builder has also received improvements to its field validation, along with a more intuitive reminder editing experience.
+  - This release complements [Apprise v2.5.0](https://github.com/caronc/apprise/releases/tag/v2.5.0), bringing the total number of supported notification services to **224**! :rocket:
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (32 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/apprise-api@sha256:7dcc5870420178e6daf8b83c415b82a82532883f16f79d78233e41c5e7c36826` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [2.4.0] - 2026-12-30
 
 ### Automated Daily Build
