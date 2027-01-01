@@ -31,7 +31,9 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
-A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Apprise API](https://github.com/caronc/apprise-api) — unified push notification gateway supporting 100+ services over a lightweight REST API. Maintained by **Daniel G. Cosenza from FNX Labs**.
+> **What it is for (Observability & Alerts):** Self-hosted HTTP notification gateway that routes alerts from scripts, CI pipelines, and monitoring tools to 100+ services including Telegram, Slack, Discord, email, and webhooks.
+
+A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Apprise API](https://github.com/caronc/apprise-api) - unified push notification gateway supporting 100+ services over a lightweight REST API. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/apprise-api`](https://hub.docker.com/r/dgcosenza/apprise-api)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/apprise-api`](https://github.com/dgcosenza/apprise-api-docker/pkgs/container/apprise-api) (identical signed multi-arch digest)
@@ -84,7 +86,7 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/apprise-api`),
 | `2` | Moving | Latest verified Apprise API 2.x build. |
 | `latest` | Moving | Latest verified Apprise API build. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -205,5 +207,5 @@ docker buildx build \
 
 ## License
 
-- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/apprise-api-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Upstream application (Apprise API):** `MIT` — see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/apprise-api-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/caronc/apprise-api/blob/master/LICENSE).
+- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/apprise-api-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Upstream application (Apprise API):** `MIT` - see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/apprise-api-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/caronc/apprise-api/blob/master/LICENSE).
