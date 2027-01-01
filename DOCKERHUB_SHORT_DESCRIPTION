@@ -1,1 +1,1 @@
-Hardened multi-arch Apprise API notification gateway on Debian 13 (rootless, 0 fixable CVEs).
+HTTP notification gateway for 100+ alert services. Hardened rootless Debian 13, 0 fixable CVEs.
