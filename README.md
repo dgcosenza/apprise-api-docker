@@ -60,19 +60,12 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 90.3 MB, arm64: 90.3 MB` |
-| Last verified build (UTC) | `2026-12-31` |
-| Published multi-arch digest | `dgcosenza/apprise-api@sha256:7dcc5870420178e6daf8b83c415b82a82532883f16f79d78233e41c5e7c36826` |
-| GHCR mirror | `ghcr.io/dgcosenza/apprise-api@sha256:7dcc5870420178e6daf8b83c415b82a82532883f16f79d78233e41c5e7c36826` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/apprise-api@sha256:7dcc5870420178e6daf8b83c415b82a82532883f16f79d78233e41c5e7c36826` |
+| Last verified build (UTC) | `2027-01-01` |
+| Published multi-arch digest | `dgcosenza/apprise-api@sha256:c3f06a5da0642f00809df9859649d9bee7bb87e56d98786cbb9d9ab795406bda` |
+| GHCR mirror | `ghcr.io/dgcosenza/apprise-api@sha256:c3f06a5da0642f00809df9859649d9bee7bb87e56d98786cbb9d9ab795406bda` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/apprise-api@sha256:c3f06a5da0642f00809df9859649d9bee7bb87e56d98786cbb9d9ab795406bda` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (32 upstream-unfixed) |
-
-**Recent upstream changes:**
-- With v2.5.0, **Apprise API is officially becoming Apprise Server!** :tada:
-- The new branding better reflects what the project has evolved into. While the REST API remains a core component, Apprise Server has grown to offer a web interface, notification...
-- This release introduces **Nudges**, extending the existing reminder functionality by allowing notifications to be scheduled before and/or after a reminder occurs. Want to receiv...
-- The URL Builder has also received improvements to its field validation, along with a more intuitive reminder editing experience.
-- This release complements [Apprise v2.5.0](https://github.com/caronc/apprise/releases/tag/v2.5.0), bringing the total number of supported notification services to **224**! :rocket:
 
 Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-113351`, `CVE-2026-115506`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064` (+22 more in CI artifacts).
 <!-- versions:end -->
